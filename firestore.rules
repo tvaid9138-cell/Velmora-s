@@ -1,0 +1,26 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{db}/documents {
+    function owner(uid) { return request.auth != null && request.auth.uid == uid; }
+    match /users/{uid} {
+      allow read, write: if owner(uid);
+      match /orders/{id} {
+        allow read, delete: if owner(uid);
+        allow create: if owner(uid) && request.resource.data.status == "Processing";
+        // Customers may only cancel; change other statuses in the Firebase console
+        allow update: if owner(uid) && resource.data.status == "Processing"
+          && request.resource.data.status == "Cancelled"
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(["status"]);
+      }
+    }
+    match /subscribers/{id} {
+      allow create: if request.resource.data.keys().hasOnly(["email","created"]) && request.resource.data.email is string && request.resource.data.email.size() < 120;
+    }
+    // Lets people log in with a mobile number: one number maps to one email
+    match /phones/{phone} {
+      allow get: if true;
+      allow create: if owner(request.resource.data.uid);
+      allow delete: if owner(resource.data.uid);
+    }
+  }
+}

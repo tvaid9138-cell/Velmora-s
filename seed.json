@@ -1,0 +1,3498 @@
+[
+ {
+  "id": "men-blazer",
+  "name": "Houndstooth Blazer Set",
+  "price": 4999,
+  "tags": [
+   "Men"
+  ],
+  "desc": "Light textured blazer with white shirt and trousers.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Black",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-pink-gown",
+  "name": "Fuchsia Slit Gown",
+  "price": 3499,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Dresses & Gowns"
+  ],
+  "desc": "V-neck evening gown with a high slit.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Pink",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-denim",
+  "name": "Girls Denim Shirt Dress",
+  "price": 1299,
+  "tags": [
+   "Kids",
+   "Dresses & Ethnic"
+  ],
+  "desc": "Belted denim dress with heart buttons.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Blue",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-red-kurti",
+  "name": "Red Kurti with Printed Pants",
+  "price": 1799,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Kurtas & Kurtis"
+  ],
+  "desc": "Red kurti paired with strawberry-print pants.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Red and Multicolour",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "men-plaid",
+  "name": "Plaid Overshirt",
+  "price": 1999,
+  "tags": [
+   "Men",
+   "T-Shirts & Shirts"
+  ],
+  "desc": "Brushed check shirt in wine and beige.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Multicolour",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-olive-set",
+  "name": "Olive Coat and Trouser Set",
+  "price": 4499,
+  "tags": [
+   "Women",
+   "Winter",
+   "Jeans & Trousers",
+   "Suits & Sets"
+  ],
+  "desc": "Long double-breasted coat with matching trousers.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Green",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-striped",
+  "name": "Boys Striped Sweatshirt and Jeans",
+  "price": 1099,
+  "tags": [
+   "Kids",
+   "Jeans & Trousers"
+  ],
+  "desc": "Rainbow-stripe sweatshirt with rolled-cuff jeans.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Multicolour",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-yellow-patiala",
+  "name": "Embroidered Kurti with Patiala",
+  "price": 2799,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Kurtas & Kurtis",
+   "Suits & Sets"
+  ],
+  "desc": "Embroidered kurti with yellow patiala and dupatta.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Red",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "men-linen",
+  "name": "Cream Linen Suit",
+  "price": 5499,
+  "tags": [
+   "Men"
+  ],
+  "desc": "Relaxed linen blazer and trousers.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Cream",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-grey-gown",
+  "name": "Draped Grey Gown",
+  "price": 3999,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Dresses & Gowns"
+  ],
+  "desc": "Long-sleeve gown with a draped waist.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Grey",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-black-coat",
+  "name": "Long Black Coat",
+  "price": 3799,
+  "tags": [
+   "Women",
+   "Winter"
+  ],
+  "desc": "Double-breasted long coat.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Black",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-pink-patiala",
+  "name": "Pink Patiala Suit",
+  "price": 2299,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Suits & Sets"
+  ],
+  "desc": "Light green kurti, pink patiala and dupatta.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Pink",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-sharara",
+  "name": "Girls Sharara Set",
+  "price": 1999,
+  "tags": [
+   "Kids",
+   "Dresses & Ethnic"
+  ],
+  "desc": "Embroidered top with flared sharara and dupatta.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Cream",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-tulle",
+  "name": "Girls Sequin Party Gown",
+  "price": 2299,
+  "tags": [
+   "Kids",
+   "Dresses & Ethnic"
+  ],
+  "desc": "Puff-sleeve gown with tulle skirt and bow.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Pink",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "m-sneaker",
+  "name": "Men’s Street Sneakers",
+  "price": 2799,
+  "tags": [
+   "Men",
+   "Footwear",
+   "Sports & Sneakers"
+  ],
+  "desc": "Lace-style sneakers for everyday wear.",
+  "sizes": [
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11"
+  ],
+  "age": "",
+  "colour": "",
+  "shoeType": "Sneakers",
+  "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?fm=webp&q=70&w=600&h=800&fit=crop"
+ },
+ {
+  "id": "m-formal",
+  "name": "Men’s Leather Formal Shoes",
+  "price": 3299,
+  "tags": [
+   "Men",
+   "Footwear",
+   "Formal & Loafers"
+  ],
+  "desc": "A smart pair for office and occasions.",
+  "sizes": [
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11"
+  ],
+  "age": "",
+  "colour": "",
+  "shoeType": "Formal Shoes",
+  "image": "https://images.unsplash.com/photo-1662541089338-c7d53b88be70?fm=webp&q=70&w=600&h=800&fit=crop"
+ },
+ {
+  "id": "m-loafer",
+  "name": "Men’s Brown Loafers",
+  "price": 2499,
+  "tags": [
+   "Men",
+   "Footwear",
+   "Formal & Loafers"
+  ],
+  "desc": "Easy slip-on loafers.",
+  "sizes": [
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11"
+  ],
+  "age": "",
+  "colour": "",
+  "shoeType": "Loafers",
+  "image": "https://images.unsplash.com/photo-1616406432452-07bc5938759d?fm=webp&q=70&w=600&h=800&fit=crop"
+ },
+ {
+  "id": "m-sport",
+  "name": "Men’s Sports Shoes",
+  "price": 2999,
+  "tags": [
+   "Men",
+   "Footwear",
+   "Sports & Sneakers"
+  ],
+  "desc": "For walking, play and active days.",
+  "sizes": [
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11"
+  ],
+  "age": "",
+  "colour": "",
+  "shoeType": "Sports Shoes",
+  "image": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?fm=webp&q=70&w=600&h=800&fit=crop"
+ },
+ {
+  "id": "m-sandal",
+  "name": "Men’s Leather Sandals",
+  "price": 1499,
+  "tags": [
+   "Men",
+   "Footwear",
+   "Sandals"
+  ],
+  "desc": "An open style for warm days.",
+  "sizes": [
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11"
+  ],
+  "age": "",
+  "colour": "",
+  "shoeType": "Sandals",
+  "image": "https://images.unsplash.com/photo-1585120824848-8a5cd41493d2?fm=webp&q=70&w=600&h=800&fit=crop"
+ },
+ {
+  "id": "m-slipper",
+  "name": "Men’s Slide Slippers",
+  "price": 699,
+  "tags": [
+   "Men",
+   "Footwear",
+   "Slippers & Flip-Flops"
+  ],
+  "desc": "Slip-on comfort for home.",
+  "sizes": [
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11"
+  ],
+  "age": "",
+  "colour": "",
+  "shoeType": "Slippers",
+  "image": "https://images.unsplash.com/photo-1603487742131-4160ec999306?fm=webp&q=70&w=600&h=800&fit=crop"
+ },
+ {
+  "id": "m-flip",
+  "name": "Men’s Flip-Flops",
+  "price": 499,
+  "tags": [
+   "Men",
+   "Footwear",
+   "Slippers & Flip-Flops"
+  ],
+  "desc": "Light flip-flops for casual use.",
+  "sizes": [
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11"
+  ],
+  "age": "",
+  "colour": "",
+  "shoeType": "Flip-Flops",
+  "image": "https://images.unsplash.com/photo-1639401226901-362b0438d5b6?fm=webp&q=70&w=600&h=800&fit=crop"
+ },
+ {
+  "id": "m-boot",
+  "name": "Men’s Lace-Up Boots",
+  "price": 3999,
+  "tags": [
+   "Men",
+   "Footwear",
+   "Boots"
+  ],
+  "desc": "Ankle coverage for cooler days.",
+  "sizes": [
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11"
+  ],
+  "age": "",
+  "colour": "",
+  "shoeType": "Boots",
+  "image": "https://images.unsplash.com/photo-1608256246200-53e635b5b65f?fm=webp&q=70&w=600&h=800&fit=crop"
+ },
+ {
+  "id": "w-heel",
+  "name": "Women’s Silver Heels",
+  "price": 2599,
+  "tags": [
+   "Women",
+   "Footwear",
+   "Heels & Wedges"
+  ],
+  "desc": "Heels for parties and occasions.",
+  "sizes": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "age": "",
+  "colour": "",
+  "shoeType": "Heels",
+  "image": "https://images.unsplash.com/photo-1574791418059-2e8d961ab4fb?fm=webp&q=70&w=600&h=800&fit=crop"
+ },
+ {
+  "id": "w-flat",
+  "name": "Women’s Open-Toe Flats",
+  "price": 1199,
+  "tags": [
+   "Women",
+   "Footwear",
+   "Flats & Casual"
+  ],
+  "desc": "Flat style for daily wear.",
+  "sizes": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "age": "",
+  "colour": "",
+  "shoeType": "Flats",
+  "image": "https://images.unsplash.com/photo-1618615098938-84fc29796e76?fm=webp&q=70&w=600&h=800&fit=crop"
+ },
+ {
+  "id": "w-sandal",
+  "name": "Women’s Peep-Toe Sandals",
+  "price": 1599,
+  "tags": [
+   "Women",
+   "Footwear",
+   "Sandals"
+  ],
+  "desc": "An open style for warm days.",
+  "sizes": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "age": "",
+  "colour": "",
+  "shoeType": "Sandals",
+  "image": "https://images.unsplash.com/photo-1630407332126-70ebb700976b?fm=webp&q=70&w=600&h=800&fit=crop"
+ },
+ {
+  "id": "w-sneaker",
+  "name": "Women’s Pastel Sneakers",
+  "price": 2699,
+  "tags": [
+   "Women",
+   "Footwear",
+   "Sports & Sneakers"
+  ],
+  "desc": "Lace-style sneakers for everyday wear.",
+  "sizes": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "age": "",
+  "colour": "",
+  "shoeType": "Sneakers",
+  "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?fm=webp&q=70&w=600&h=800&fit=crop"
+ },
+ {
+  "id": "w-wedge",
+  "name": "Women’s Maroon Wedges",
+  "price": 2199,
+  "tags": [
+   "Women",
+   "Footwear",
+   "Heels & Wedges"
+  ],
+  "desc": "Raised wedge style.",
+  "sizes": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "age": "",
+  "colour": "",
+  "shoeType": "Wedges",
+  "image": "https://images.unsplash.com/photo-1562273138-f46be4ebdf33?fm=webp&q=70&w=600&h=800&fit=crop"
+ },
+ {
+  "id": "w-slipper",
+  "name": "Women’s Soft Slippers",
+  "price": 599,
+  "tags": [
+   "Women",
+   "Footwear",
+   "Slippers & Flip-Flops"
+  ],
+  "desc": "Slip-on comfort for home.",
+  "sizes": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "age": "",
+  "colour": "",
+  "shoeType": "Slippers",
+  "image": "https://images.unsplash.com/photo-1543420629-5350879dd4cd?fm=webp&q=70&w=600&h=800&fit=crop"
+ },
+ {
+  "id": "w-boot",
+  "name": "Women’s Brown Boots",
+  "price": 3499,
+  "tags": [
+   "Women",
+   "Footwear",
+   "Boots"
+  ],
+  "desc": "Ankle coverage for cooler days.",
+  "sizes": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "age": "",
+  "colour": "",
+  "shoeType": "Boots",
+  "image": "https://images.unsplash.com/photo-1605733160314-4fc7dac4bb16?fm=webp&q=70&w=600&h=800&fit=crop"
+ },
+ {
+  "id": "w-casual",
+  "name": "Women’s Casual Plimsolls",
+  "price": 1799,
+  "tags": [
+   "Women",
+   "Footwear",
+   "Flats & Casual"
+  ],
+  "desc": "A relaxed casual pair.",
+  "sizes": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "age": "",
+  "colour": "",
+  "shoeType": "Casual Shoes",
+  "image": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?fm=webp&q=70&w=600&h=800&fit=crop"
+ },
+ {
+  "id": "k-school",
+  "name": "Kids’ School Shoes",
+  "price": 1299,
+  "tags": [
+   "Kids",
+   "Footwear",
+   "Flats & Casual"
+  ],
+  "desc": "For school days.",
+  "sizes": [
+   "8C",
+   "10C",
+   "12C",
+   "1",
+   "2",
+   "3"
+  ],
+  "age": "",
+  "colour": "",
+  "shoeType": "School Shoes",
+  "image": "https://images.unsplash.com/photo-1744812441699-a4bd388a77a5?fm=webp&q=70&w=600&h=800&fit=crop"
+ },
+ {
+  "id": "k-sneaker",
+  "name": "Kids’ Colourful Sneakers",
+  "price": 1499,
+  "tags": [
+   "Kids",
+   "Footwear",
+   "Sports & Sneakers"
+  ],
+  "desc": "Lace-style sneakers for everyday wear.",
+  "sizes": [
+   "8C",
+   "10C",
+   "12C",
+   "1",
+   "2",
+   "3"
+  ],
+  "age": "",
+  "colour": "",
+  "shoeType": "Sneakers",
+  "image": "https://images.unsplash.com/photo-1744812441981-44d4f466361f?fm=webp&q=70&w=600&h=800&fit=crop"
+ },
+ {
+  "id": "k-sport",
+  "name": "Kids’ Sports Shoes",
+  "price": 1599,
+  "tags": [
+   "Kids",
+   "Footwear",
+   "Sports & Sneakers"
+  ],
+  "desc": "For walking, play and active days.",
+  "sizes": [
+   "8C",
+   "10C",
+   "12C",
+   "1",
+   "2",
+   "3"
+  ],
+  "age": "",
+  "colour": "",
+  "shoeType": "Sports Shoes",
+  "image": "https://images.unsplash.com/photo-1744812441708-674b4fe49c94?fm=webp&q=70&w=600&h=800&fit=crop"
+ },
+ {
+  "id": "k-sandal",
+  "name": "Kids’ Pink Sandals",
+  "price": 899,
+  "tags": [
+   "Kids",
+   "Footwear",
+   "Sandals"
+  ],
+  "desc": "An open style for warm days.",
+  "sizes": [
+   "8C",
+   "10C",
+   "12C",
+   "1",
+   "2",
+   "3"
+  ],
+  "age": "",
+  "colour": "",
+  "shoeType": "Sandals",
+  "image": "https://images.unsplash.com/photo-1744789759290-1ca5fc539bc0?fm=webp&q=70&w=600&h=800&fit=crop"
+ },
+ {
+  "id": "k-slipper",
+  "name": "Kids’ Blue Slippers",
+  "price": 499,
+  "tags": [
+   "Kids",
+   "Footwear",
+   "Slippers & Flip-Flops"
+  ],
+  "desc": "Slip-on comfort for home.",
+  "sizes": [
+   "8C",
+   "10C",
+   "12C",
+   "1",
+   "2",
+   "3"
+  ],
+  "age": "",
+  "colour": "",
+  "shoeType": "Slippers",
+  "image": "https://images.unsplash.com/photo-1785357693743-383a979d1878?fm=webp&q=70&w=600&h=800&fit=crop"
+ },
+ {
+  "id": "k-casual",
+  "name": "Kids’ Pink Striped Sneakers",
+  "price": 1399,
+  "tags": [
+   "Kids",
+   "Footwear",
+   "Flats & Casual"
+  ],
+  "desc": "Lace-style sneakers for everyday wear.",
+  "sizes": [
+   "8C",
+   "10C",
+   "12C",
+   "1",
+   "2",
+   "3"
+  ],
+  "age": "",
+  "colour": "",
+  "shoeType": "Casual Shoes",
+  "image": "https://images.unsplash.com/photo-1744812441866-80ff6acfebdf?fm=webp&q=70&w=600&h=800&fit=crop"
+ },
+ {
+  "id": "k-boot",
+  "name": "Kids’ Brown Boots",
+  "price": 1699,
+  "tags": [
+   "Kids",
+   "Footwear",
+   "Boots"
+  ],
+  "desc": "Ankle coverage for cooler days.",
+  "sizes": [
+   "8C",
+   "10C",
+   "12C",
+   "1",
+   "2",
+   "3"
+  ],
+  "age": "",
+  "colour": "",
+  "shoeType": "Boots",
+  "image": "https://images.unsplash.com/photo-1744814917806-1d27bd3f1efa?fm=webp&q=70&w=600&h=800&fit=crop"
+ },
+ {
+  "id": "m-casual",
+  "name": "Men’s Orange Casual Shoes",
+  "price": 1999,
+  "tags": [
+   "Men",
+   "Footwear",
+   "Flats & Casual"
+  ],
+  "desc": "A relaxed casual pair.",
+  "sizes": [
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11"
+  ],
+  "age": "",
+  "colour": "",
+  "shoeType": "Casual Shoes",
+  "image": "https://images.unsplash.com/photo-1771049873881-45b23a2e9847?fm=webp&q=70&w=600&h=800&fit=crop"
+ },
+ {
+  "id": "k-flip",
+  "name": "Kids’ Striped Flip-Flops",
+  "price": 399,
+  "tags": [
+   "Kids",
+   "Footwear",
+   "Slippers & Flip-Flops"
+  ],
+  "desc": "Light flip-flops for casual use.",
+  "sizes": [
+   "8C",
+   "10C",
+   "12C",
+   "1",
+   "2",
+   "3"
+  ],
+  "age": "",
+  "colour": "",
+  "shoeType": "Flip-Flops",
+  "image": "https://images.unsplash.com/photo-1601233216647-4fb22eb08425?fm=webp&q=70&w=600&h=800&fit=crop"
+ },
+ {
+  "id": "a-satchel",
+  "name": "Brown Satchel Bag",
+  "price": 2499,
+  "tags": [
+   "Unisex",
+   "Accessory"
+  ],
+  "desc": "Brown Satchel Bag to finish your look.",
+  "sizes": [
+   "One size"
+  ],
+  "age": "12 years and above",
+  "colour": "Brown",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "a-wallet",
+  "name": "Black Bifold Wallet",
+  "price": 699,
+  "tags": [
+   "Unisex",
+   "Accessory"
+  ],
+  "desc": "Black Bifold Wallet to finish your look.",
+  "sizes": [
+   "One size"
+  ],
+  "age": "12 years and above",
+  "colour": "Black",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "a-bwallet",
+  "name": "Brown Wallet",
+  "price": 649,
+  "tags": [
+   "Unisex",
+   "Accessory"
+  ],
+  "desc": "Brown Wallet to finish your look.",
+  "sizes": [
+   "One size"
+  ],
+  "age": "12 years and above",
+  "colour": "Brown",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "a-watch",
+  "name": "Watch and Wallet Set",
+  "price": 1999,
+  "tags": [
+   "Unisex",
+   "Accessory"
+  ],
+  "desc": "Watch and Wallet Set to finish your look.",
+  "sizes": [
+   "One size"
+  ],
+  "age": "12 years and above",
+  "colour": "",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "a-glasses",
+  "name": "Tortoiseshell Sunglasses",
+  "price": 899,
+  "tags": [
+   "Unisex",
+   "Accessory"
+  ],
+  "desc": "Tortoiseshell Sunglasses to finish your look.",
+  "sizes": [
+   "One size"
+  ],
+  "age": "12 years and above",
+  "colour": "",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "a-belt",
+  "name": "Belt and Wallet Gift Set",
+  "price": 1499,
+  "tags": [
+   "Unisex",
+   "Accessory"
+  ],
+  "desc": "Belt and Wallet Gift Set to finish your look.",
+  "sizes": [
+   "One size"
+  ],
+  "age": "12 years and above",
+  "colour": "",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-pink-rib-top",
+  "name": "Pink Ribbed V-Neck Top",
+  "price": 699,
+  "tags": [
+   "Women",
+   "T-Shirts & Shirts",
+   "Tops"
+  ],
+  "desc": "Ribbed long-sleeve top with a lace inner look.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Pink",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-black-lace-tunic",
+  "name": "Black Lace-Trim Long Top",
+  "price": 999,
+  "tags": [
+   "Women",
+   "T-Shirts & Shirts",
+   "Tops"
+  ],
+  "desc": "Asymmetric long top with lace trim.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Black",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-blue-tie-top",
+  "name": "Sky Blue Tie-Front Top",
+  "price": 799,
+  "tags": [
+   "Women",
+   "T-Shirts & Shirts",
+   "Tops"
+  ],
+  "desc": "Ruffled tie-front top with a white layer look.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Blue",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-brown-knit-top",
+  "name": "Brown Fuzzy Lace Top",
+  "price": 899,
+  "tags": [
+   "Women",
+   "T-Shirts & Shirts",
+   "Tops"
+  ],
+  "desc": "Soft-textured top with a lace neckline.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Brown",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-olive-lace-top",
+  "name": "Olive Off-Shoulder Lace Top",
+  "price": 849,
+  "tags": [
+   "Women",
+   "T-Shirts & Shirts",
+   "Tops"
+  ],
+  "desc": "Off-shoulder lace top with flared sleeves.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Green",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-brown-cutout-top",
+  "name": "Brown Cut-Out Top",
+  "price": 749,
+  "tags": [
+   "Women",
+   "T-Shirts & Shirts",
+   "Tops"
+  ],
+  "desc": "Fitted textured top with a ring detail.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Brown",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-striped-top",
+  "name": "Striped V-Neck Top",
+  "price": 799,
+  "tags": [
+   "Women",
+   "T-Shirts & Shirts",
+   "Tops"
+  ],
+  "desc": "Multicolour striped top with wide sleeves.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Multicolour",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-pink-bubble-dress",
+  "name": "Pink Bubble-Hem Dress",
+  "price": 1299,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Dresses & Gowns"
+  ],
+  "desc": "Short dress with flutter sleeves.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Pink",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-print-mini-dress",
+  "name": "Printed One-Shoulder Dress",
+  "price": 1199,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Dresses & Gowns"
+  ],
+  "desc": "Long-sleeve printed mini dress.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Multicolour",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-white-midi-dress",
+  "name": "Ivory Off-Shoulder Midi Dress",
+  "price": 1699,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Dresses & Gowns"
+  ],
+  "desc": "Fitted bodice with a flared midi skirt.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "White",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-yellow-floral-coord",
+  "name": "Yellow Floral Co-ord Set",
+  "price": 1499,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Suits & Sets"
+  ],
+  "desc": "Printed waistcoat top with wide-leg pants.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Yellow and Multicolour",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-purple-lehenga",
+  "name": "Purple Lehenga Choli",
+  "price": 3999,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Lehengas"
+  ],
+  "desc": "Printed lehenga, choli and dupatta.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Purple",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-beige-dhoti-pants",
+  "name": "Beige Dhoti Pants",
+  "price": 899,
+  "tags": [
+   "Women",
+   "Jeans & Trousers"
+  ],
+  "desc": "Draped pants with a tapered ankle.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Cream",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-cream-drape-dress",
+  "name": "Cream Draped Floral Dress",
+  "price": 1599,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Dresses & Gowns"
+  ],
+  "desc": "Sleeveless dress with a knot drape and floral hem.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Cream and Multicolour",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-rose-gown",
+  "name": "Rose Embroidered Gown",
+  "price": 3799,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Dresses & Gowns"
+  ],
+  "desc": "Floor-length gown with an embroidered bodice.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Red",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-champagne-sharara",
+  "name": "Champagne Sharara Set",
+  "price": 3299,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Suits & Sets"
+  ],
+  "desc": "Embellished kurta with sharara and dupatta.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Cream",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-pink-floral-top",
+  "name": "Pink Floral Tie Top",
+  "price": 749,
+  "tags": [
+   "Women",
+   "T-Shirts & Shirts",
+   "Tops"
+  ],
+  "desc": "Sheer floral top with a front tie.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Pink and Multicolour",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-multi-anarkali",
+  "name": "Multicolour Print Anarkali",
+  "price": 2499,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Suits & Sets"
+  ],
+  "desc": "Printed flared anarkali with a purple dupatta.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Multicolour",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-ivory-leaf-lehenga",
+  "name": "Ivory Leaf Work Lehenga",
+  "price": 4999,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Lehengas"
+  ],
+  "desc": "Ivory lehenga with a striped blouse and dupatta.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "White",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-rainbow-lehenga",
+  "name": "Green Multicolour Lehenga",
+  "price": 3499,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Lehengas"
+  ],
+  "desc": "Multicolour panel lehenga with a green dupatta.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Green and Multicolour",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-olive-saree",
+  "name": "Olive Shimmer Saree",
+  "price": 3999,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Sarees"
+  ],
+  "desc": "Shimmer saree with an embellished border and blouse.",
+  "sizes": [
+   "Free size"
+  ],
+  "age": "12 years and above",
+  "colour": "Green",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-ivory-mirror-lehenga",
+  "name": "Ivory Mirror Work Lehenga",
+  "price": 4799,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Lehengas"
+  ],
+  "desc": "Flared ivory lehenga with mirror detailing.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "White",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-bridal-lehenga",
+  "name": "Purple Multicolour Bridal Lehenga",
+  "price": 7999,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Lehengas"
+  ],
+  "desc": "Heavily embroidered lehenga choli with dupatta.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Purple and Multicolour",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-beige-gharara",
+  "name": "Beige Gharara Set",
+  "price": 3299,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Suits & Sets"
+  ],
+  "desc": "Kurta, gharara and dupatta in beige.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Cream",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-blush-patiala-suit",
+  "name": "Ivory Embroidered Patiala Suit",
+  "price": 2999,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Suits & Sets"
+  ],
+  "desc": "Embroidered kurta with patiala and dupatta.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Red and White",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-brown-maxi",
+  "name": "Brown Off-Shoulder Maxi Dress",
+  "price": 1499,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Dresses & Gowns"
+  ],
+  "desc": "Ruched long-sleeve maxi dress.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Brown",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-maroon-gown",
+  "name": "Maroon Strappy Gown",
+  "price": 1899,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Dresses & Gowns"
+  ],
+  "desc": "Fitted long gown with a slit.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Maroon",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-rani-anarkali",
+  "name": "Rani Pink Anarkali Set",
+  "price": 2799,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Suits & Sets"
+  ],
+  "desc": "Flared anarkali with dupatta.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Pink",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-red-anarkali",
+  "name": "Red Embroidered Anarkali Set",
+  "price": 3199,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Suits & Sets"
+  ],
+  "desc": "Flared anarkali with motifs and dupatta.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Red",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-sky-anarkali",
+  "name": "Sky Blue Anarkali Set",
+  "price": 2999,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Suits & Sets"
+  ],
+  "desc": "Embroidered anarkali with skirt and dupatta.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Blue",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-rust-belted-dress",
+  "name": "Rust Belted Midi Dress",
+  "price": 1399,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Dresses & Gowns"
+  ],
+  "desc": "Midi dress with a buckle belt and white sleeves.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Brown",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-red-sequin-saree",
+  "name": "Red Sequin Saree",
+  "price": 3499,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Sarees"
+  ],
+  "desc": "Sequin saree with a matching blouse.",
+  "sizes": [
+   "Free size"
+  ],
+  "age": "12 years and above",
+  "colour": "Red",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-pink-saree",
+  "name": "Blush Pink Saree",
+  "price": 2299,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Sarees"
+  ],
+  "desc": "Light saree with small embellishments.",
+  "sizes": [
+   "Free size"
+  ],
+  "age": "12 years and above",
+  "colour": "Pink",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-orange-sharara",
+  "name": "Orange Sharara with Jacket",
+  "price": 3599,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Suits & Sets"
+  ],
+  "desc": "Crop top, sharara and long printed jacket.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Orange",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-ivory-anarkali",
+  "name": "Ivory Anarkali Set",
+  "price": 2899,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Suits & Sets"
+  ],
+  "desc": "Anarkali with pants and a bordered dupatta.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "White",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-mauve-anarkali",
+  "name": "Mauve Tiered Anarkali",
+  "price": 2699,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Suits & Sets"
+  ],
+  "desc": "Flared anarkali with tassel trim.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Pink and Red",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-sage-polo-dress",
+  "name": "Sage Ribbed Collar Dress",
+  "price": 1199,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Dresses & Gowns"
+  ],
+  "desc": "Short-sleeve ribbed dress with side lacing.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Green",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-navy-knit-maxi",
+  "name": "Navy Knit Maxi Dress",
+  "price": 1699,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Dresses & Gowns"
+  ],
+  "desc": "Long-sleeve maxi dress with a front tie.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Blue",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-rani-shirt-dress",
+  "name": "Rani Pink Belted Shirt Dress",
+  "price": 1499,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Dresses & Gowns"
+  ],
+  "desc": "Button-front long dress with a belt.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Pink",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-floral-ombre-lehenga",
+  "name": "Cream and Wine Floral Lehenga",
+  "price": 5499,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Lehengas"
+  ],
+  "desc": "Floral lehenga with an embellished top.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Maroon and Cream",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-black-tiered-dress",
+  "name": "Black Tiered Dress",
+  "price": 1299,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Dresses & Gowns"
+  ],
+  "desc": "Long-sleeve tiered dress.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Red and Black",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-rust-wrap-dress",
+  "name": "Rust Wrap Shirt Dress",
+  "price": 1199,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Dresses & Gowns"
+  ],
+  "desc": "Collared short dress with a draped waist.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Brown",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-blue-halter-dress",
+  "name": "Blue Halter Dress",
+  "price": 999,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Dresses & Gowns"
+  ],
+  "desc": "Short halter-neck dress.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Blue",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-grey-wrap-dress",
+  "name": "Grey Floral Wrap Dress",
+  "price": 1099,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Dresses & Gowns"
+  ],
+  "desc": "Sleeveless wrap dress with small flowers.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Grey and Multicolour",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-boho-midi-dress",
+  "name": "Cream Boho Print Midi Dress",
+  "price": 1599,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Dresses & Gowns"
+  ],
+  "desc": "Printed tiered midi dress with a waist tie.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Cream and Multicolour",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-lotus-kurti",
+  "name": "Lotus Print Short Kurti",
+  "price": 799,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Kurtas & Kurtis"
+  ],
+  "desc": "Square-neck kurti with flared sleeves.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Multicolour",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-navy-kurta",
+  "name": "Navy Floral Kurta",
+  "price": 999,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Kurtas & Kurtis"
+  ],
+  "desc": "Straight kurta with a trimmed neckline.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Blue and Multicolour",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-dark-print-kurti",
+  "name": "Dark Green Print Kurti",
+  "price": 849,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Kurtas & Kurtis"
+  ],
+  "desc": "Square-neck full-sleeve kurti.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Green and Multicolour",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-blue-chikankari-kurta",
+  "name": "Sky Blue Embroidered Kurta",
+  "price": 1299,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Kurtas & Kurtis"
+  ],
+  "desc": "Long kurta with white embroidery.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Blue and Red",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-black-floral-kurti",
+  "name": "Black Floral Kurti",
+  "price": 899,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Kurtas & Kurtis"
+  ],
+  "desc": "Square-neck printed kurti.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Black and Multicolour",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-maroon-kurta-set",
+  "name": "Maroon Embroidered Kurta Set",
+  "price": 1899,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Suits & Sets"
+  ],
+  "desc": "Kurta with embroidered yoke and cream pants.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Red and Maroon",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-navy-floral-dress",
+  "name": "Floral Ruffle-Hem Dress",
+  "price": 999,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Dresses & Gowns"
+  ],
+  "desc": "V-neck short dress with flutter sleeves.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Multicolour",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-taupe-drape-dress",
+  "name": "Taupe Pleated Drape Dress",
+  "price": 1799,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Dresses & Gowns"
+  ],
+  "desc": "Loose pleated dress with a V-neck.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Cream",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-rust-patiala-set",
+  "name": "Ivory and Rust Patiala Set",
+  "price": 1399,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Suits & Sets"
+  ],
+  "desc": "Block-print kurti with rust patiala.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "White and Brown",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-brown-check-set",
+  "name": "Brown Kurti and Check Pants Set",
+  "price": 1299,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Suits & Sets"
+  ],
+  "desc": "Solid kurti with checked wide pants.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Brown",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-navy-stripe-kurti",
+  "name": "Navy Stripe Kurti",
+  "price": 799,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Kurtas & Kurtis"
+  ],
+  "desc": "Short kurti with vertical stripes.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Blue",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-mustard-kurti",
+  "name": "Mustard Side-Tie Kurti",
+  "price": 899,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Kurtas & Kurtis"
+  ],
+  "desc": "Printed kurti with side lacing.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Yellow",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-maroon-button-tunic",
+  "name": "Maroon Button Tunic",
+  "price": 849,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Tops"
+  ],
+  "desc": "Tunic with a button placket.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Maroon",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-red-motif-kurti",
+  "name": "Red Motif Scallop Kurti",
+  "price": 999,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Kurtas & Kurtis"
+  ],
+  "desc": "Printed kurti with a scalloped hem.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Red",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-rani-chikankari-kurta",
+  "name": "Rani Pink Embroidered Kurta",
+  "price": 1299,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Kurtas & Kurtis"
+  ],
+  "desc": "Full-sleeve embroidered kurta.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Pink and Red",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-aqua-print-set",
+  "name": "Aqua Print Kurta Set",
+  "price": 1499,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Suits & Sets"
+  ],
+  "desc": "Printed short kurta with loose pants.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Blue and Multicolour",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-floral-kurta-set",
+  "name": "Ivory Floral Kurta Set",
+  "price": 1799,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Suits & Sets"
+  ],
+  "desc": "Printed kurta and pants with a pink dupatta.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "White and Multicolour",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-teal-sharara-set",
+  "name": "Teal Print Kurta Set",
+  "price": 1999,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Suits & Sets"
+  ],
+  "desc": "Kurta, flared pants and teal dupatta.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Blue and Multicolour",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-pink-patiala-set",
+  "name": "Hot Pink Patiala Suit",
+  "price": 2199,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Suits & Sets"
+  ],
+  "desc": "Kurta, patiala and net dupatta.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Pink",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-shell-trim-dress",
+  "name": "Floral Tassel-Trim Dress",
+  "price": 1299,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Dresses & Gowns"
+  ],
+  "desc": "Short printed dress with trim detailing.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Multicolour",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-denim-blue-maxi",
+  "name": "Light Blue Tie-Strap Maxi Dress",
+  "price": 1499,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Dresses & Gowns"
+  ],
+  "desc": "Long sleeveless dress with tie straps.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Blue",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-black-sparkle-dress",
+  "name": "Black Sparkle Mini Dress",
+  "price": 1399,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Dresses & Gowns"
+  ],
+  "desc": "Fitted dress with sheer sleeves.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Black",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-red-peplum-top",
+  "name": "Red Peplum Top",
+  "price": 699,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Tops"
+  ],
+  "desc": "Ruffled peplum top.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Red and Maroon",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-purple-kurta-set",
+  "name": "Purple Print Kurta Set",
+  "price": 1699,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Suits & Sets"
+  ],
+  "desc": "Long printed kurta with white pants.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Purple and Multicolour",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-white-chikankari-kurta",
+  "name": "White Embroidered Kurta",
+  "price": 1199,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Kurtas & Kurtis"
+  ],
+  "desc": "Tone-on-tone embroidered kurta.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Red and White",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-pink-print-set",
+  "name": "Pink Block Print Suit",
+  "price": 1899,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Suits & Sets"
+  ],
+  "desc": "Kurta, pants and dupatta.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Pink and Multicolour",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-lime-ombre-kurta",
+  "name": "Lime Yellow Embroidered Kurta",
+  "price": 1199,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Kurtas & Kurtis"
+  ],
+  "desc": "Full-sleeve kurta with embroidery.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Yellow and Red",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-olive-kurta",
+  "name": "Olive Green Embroidered Kurta",
+  "price": 1099,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Kurtas & Kurtis"
+  ],
+  "desc": "V-neck kurta with white embroidery.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Green and Red",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-blue-strap-kurta",
+  "name": "Sky Blue Strappy Chikankari Kurta",
+  "price": 1299,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Kurtas & Kurtis"
+  ],
+  "desc": "Sleeveless long kurta with side slits.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Blue",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-powder-blue-set",
+  "name": "Powder Blue Kurta Set",
+  "price": 1799,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Suits & Sets"
+  ],
+  "desc": "Embroidered kurta with matching pants.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Blue",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "women-pista-kurta-set",
+  "name": "Pista Green Kurta Set",
+  "price": 1899,
+  "tags": [
+   "Women",
+   "Dresses & Ethnic",
+   "Suits & Sets"
+  ],
+  "desc": "Embroidered kurta with white palazzo.",
+  "sizes": [
+   "Small (S)",
+   "Medium (M)",
+   "Large (L)",
+   "XL",
+   "XXL"
+  ],
+  "age": "12 years and above",
+  "colour": "Green",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-blue-flower-gown",
+  "name": "Sky Blue Flower Gown",
+  "price": 2999,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Long tulle gown with flower details.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Blue",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-pink-dress-shrug",
+  "name": "Pink Print Dress with Shrug",
+  "price": 1199,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Printed dress with a short-sleeve shrug.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Pink and Multicolour",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-black-kurti-set",
+  "name": "Black Embroidered Kurti Set",
+  "price": 1099,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Kurti with matching wide pants.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Red and Black",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-pink-lotus-sharara",
+  "name": "Pink Lotus Print Sharara Set",
+  "price": 1499,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Kurta, sharara and dupatta.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Pink and Multicolour",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-blue-dungaree",
+  "name": "Blue Dungaree Set",
+  "price": 799,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Striped tee with a soft dungaree.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Blue",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-pink-heart-set",
+  "name": "Pink Heart Stripe Set",
+  "price": 999,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Printed kurti with green pants.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Pink",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-blue-sequin-frock",
+  "name": "Blue Sequin Party Frock",
+  "price": 1699,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Puff-sleeve frock with a tulle skirt.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Blue",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-blue-shirt-cargo",
+  "name": "Blue Stripe Shirt and Cargo Set",
+  "price": 1199,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Boys' striped shirt with cargo pants.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Blue",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-rani-bow-frock",
+  "name": "Rani Pink Bow Frock",
+  "price": 1099,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Satin frock with a pearl-trim bow.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Pink",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-yellow-jamna-set",
+  "name": "Yellow Festive Skirt Set",
+  "price": 1299,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Printed top and skirt with lace trim.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Yellow",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-navy-collar-dress",
+  "name": "Navy Collar Dress",
+  "price": 999,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Long-sleeve dress with a lace collar.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Blue",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-floral-skort-set",
+  "name": "Floral Top and Yellow Skirt Set",
+  "price": 899,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Sleeveless top with a skirt.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Yellow and Multicolour",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-cream-floral-frock",
+  "name": "Cream Floral Tiered Frock",
+  "price": 899,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Tiered frock with a bow.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Red and Cream",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-lilac-ruffle-gown",
+  "name": "Lilac Pink Ruffle Gown",
+  "price": 3299,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Layered off-shoulder party gown.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Pink and Purple",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-red-bow-frock",
+  "name": "Red Bow Frock",
+  "price": 899,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Short frock with a bow.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Red",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-white-bloomer-set",
+  "name": "White Top and Mustard Bloomer Set",
+  "price": 699,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Frill top with bloomers.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Yellow and White",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-pink-stripe-set",
+  "name": "Pink Stripe and Blue Pants Set",
+  "price": 999,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Strappy printed top with pants.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Pink and Blue",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-lilac-tulle-gown",
+  "name": "Lilac Sequin Tulle Gown",
+  "price": 1999,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Long tulle gown with a sequin bodice.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Purple",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-green-lace-frock",
+  "name": "Green Lace Party Frock",
+  "price": 1599,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Sleeveless lace frock.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Green",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-ivory-sherwani",
+  "name": "Ivory Embroidered Sherwani Set",
+  "price": 2999,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Boys’ sherwani jacket with kurta and pants.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Red and White",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-green-kurta-boys",
+  "name": "Dark Green Kurta Pajama Set",
+  "price": 1299,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Boys’ printed kurta with white pajama.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Green",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-red-check-cargo",
+  "name": "Red Check Shirt and Black Cargo Set",
+  "price": 1199,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Boys’ shirt with cargo pants.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Red and Black",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-navy-stripe-tee",
+  "name": "Navy Stripe Tee and Pants Set",
+  "price": 899,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Striped T-shirt with navy pants.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Blue",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-green-bear-set",
+  "name": "Green Bear Sweatshirt Set",
+  "price": 999,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Colour-block sweatshirt and joggers.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Green",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-black-hoodie-set",
+  "name": "Black Hoodie Tracksuit",
+  "price": 1399,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Zip hoodie with joggers.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Black",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-yellow-stripe-shorts",
+  "name": "Yellow Stripe Shirt and Shorts Set",
+  "price": 899,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Shirt, tee and shorts.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Yellow",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-blue-waistcoat-set",
+  "name": "Blue Waistcoat Set",
+  "price": 1299,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Shirt, waistcoat and trousers.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Blue",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-denim-dungaree",
+  "name": "Denim Dungaree with White Tee",
+  "price": 799,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Denim dungaree set.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Blue and White",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-cream-lehenga-girls",
+  "name": "Cream Embroidered Lehenga Set",
+  "price": 1599,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Girls’ top and long skirt.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Red and Cream",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-floral-gharara-girls",
+  "name": "White Floral Sharara Suit",
+  "price": 1299,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Printed kurta, sharara and dupatta.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "White and Multicolour",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-ivory-palazzo-girls",
+  "name": "Ivory Flower Palazzo Set",
+  "price": 1199,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Crop top with wide palazzo.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "White",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-pink-blue-set",
+  "name": "Pink Kurti and Blue Pants Set",
+  "price": 999,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Kurti with striped pants.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Pink and Blue",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-red-gharara-girls",
+  "name": "Red Sharara Set",
+  "price": 1699,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Girls’ festive kurta and sharara.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Red",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-black-velvet-suit",
+  "name": "Black Velvet Tuxedo Set",
+  "price": 2499,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Boys’ party suit with bow tie.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Black",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-rani-rose-dress",
+  "name": "Rani Pink Rose Hem Dress",
+  "price": 1199,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Sleeveless dress with large roses.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Pink",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-peach-patiala-girls",
+  "name": "Peach Embroidered Kurta Set",
+  "price": 1199,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Embroidered kurta with salwar.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Red",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-green-flower-tracksuit",
+  "name": "Green Flower Tracksuit",
+  "price": 1099,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Sweatshirt and joggers.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Green",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-orange-patiala-girls",
+  "name": "Orange Embroidered Kurta Set",
+  "price": 1299,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Kurta with matching salwar.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Red and Orange",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-multi-jumpsuit",
+  "name": "Multicolour Halter Jumpsuit",
+  "price": 999,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Girls’ printed halter set.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Multicolour",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-green-sweatshirt-set",
+  "name": "Green Graphic Sweatshirt Set",
+  "price": 1199,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Printed sweatshirt with flared pants.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Green",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-denim-jacket-set",
+  "name": "Denim Jacket and Jeans Set",
+  "price": 1699,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Denim jacket, tee and jeans.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Blue",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-white-check-set",
+  "name": "White Check Top and Pants Set",
+  "price": 899,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Girls’ checked top with tie-waist pants.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "White",
+  "shoeType": "",
+  "image": ""
+ },
+ {
+  "id": "kids-navy-polka-dress",
+  "name": "Navy Polka Dot Dress",
+  "price": 899,
+  "tags": [
+   "Kids"
+  ],
+  "desc": "Strappy bubble-hem dress.",
+  "sizes": [
+   "Small (2–3 yrs)",
+   "Medium (4–5 yrs)",
+   "Large (6–7 yrs)",
+   "XL (8–9 yrs)",
+   "XXL (10–11 yrs)"
+  ],
+  "age": "2–11 years",
+  "colour": "Blue",
+  "shoeType": "",
+  "image": ""
+ }
+]

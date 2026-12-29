@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>VELMORA Admin</title><link rel="stylesheet" href="admin.css"></head>
+<body>
+<header><img src="/images/logo/velmora-logo-clear.png" alt="VELMORA"><h1>Admin</h1><a href="/" target="_blank">View shop</a><button id="logout" hidden>Logout</button></header>
+<p id="msg" role="status"></p>
+<form id="login" class="box" hidden><h2>Admin login</h2><label>Username<input name="username" value="admin" autocomplete="username" required></label><label>Password<input name="password" type="password" autocomplete="current-password" required></label><button>Login</button></form>
+<main id="panel" hidden>
+  <form id="product" class="box"><h2 id="formTitle">Add product</h2>
+    <label>Name<input name="name" maxlength="80" required></label><label>Price (₹)<input name="price" type="number" min="1" required></label>
+    <label>Section<select name="section"><option>Women</option><option>Men</option><option>Kids</option></select></label>
+    <label>Categories (comma separated)<input name="categories" placeholder="Dresses &amp; Ethnic, Sarees"></label>
+    <label>Sizes (comma separated)<input name="sizes" value="S, M, L, XL" required></label><label>Colour<input name="colour"></label>
+    <label class="check"><input type="checkbox" name="footwear"> This is footwear</label><label>Footwear type<input name="shoeType" placeholder="Sneakers"></label>
+    <label class="wide">Description<textarea name="desc" maxlength="300" required></textarea></label>
+    <label class="wide">Photo<input name="photo" type="file" accept="image/jpeg,image/png,image/webp"></label>
+    <button>Save product</button><button type="button" id="cancel">Clear</button></form>
+  <input id="find" type="search" placeholder="Search products" aria-label="Search products"><p id="count"></p><div id="list"></div>
+</main>
+<script src="admin.js"></script>
+</body></html>
